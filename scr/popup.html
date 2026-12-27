@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <style>
+    body { width: 300px; padding: 14px; font-family: sans-serif; font-size: 14px; color: #222; }
+    h3 { margin: 0 0 12px 0; font-size: 16px; }
+    .field { display: flex; flex-direction: column; gap: 4px; margin-bottom: 10px; }
+    input, select, button { padding: 8px; border: 1px solid #ccc; border-radius: 6px; font-size: 13px; }
+    button.primary { background: #0066cc; color: #fff; border: none; font-weight: 600; cursor: pointer; width: 100%; }
+    details { margin-top: 12px; border-top: 1px solid #eee; padding-top: 10px; }
+    summary { cursor: pointer; color: #0066cc; font-weight: 600; user-select: none; }
+    .sub-form { display: flex; gap: 6px; margin-top: 8px; }
+    .sub-form input { flex: 1; }
+    .sub-form button { background: #28a745; color: #fff; border: none; cursor: pointer; }
+    .msg { margin-top: 8px; color: #28a745; font-weight: 600; text-align: center; }
+  </style>
+</head>
+<body>
+  <h3 data-i18n="popupHeading">Добавить текущий сайт</h3>
+  <form id="popup-add-site">
+    <div class="field">
+      <label data-i18n="labelName">Название:</label>
+      <input type="text" id="site-title" required>
+    </div>
+    <div class="field">
+      <label data-i18n="labelUrl">URL:</label>
+      <input type="text" id="site-url" required>
+    </div>
+    <div class="field">
+      <label data-i18n="popupCategoryLabel">Категория:</label>
+      <select id="category-select"></select>
+    </div>
+    <button type="submit" class="primary" data-i18n="popupSaveBtn">Сохранить в JumpMatrix</button>
+  </form>
+
+  <details id="popup-new-page-details">
+    <summary data-i18n="popupNewCatSummary">+ Добавить новую категорию</summary>
+    <form id="popup-add-page" class="sub-form">
+      <input type="text" id="new-page-title" data-i18n-placeholder="popupNewCatPlaceholder" placeholder="Название категории" required>
+      <button type="submit">OK</button>
+    </form>
+  </details>
+
+  <div id="status-msg" class="msg"></div>
+
+  <script src="i18n.js"></script>
+  <script src="popup.js"></script>
+</body>
+</html>
