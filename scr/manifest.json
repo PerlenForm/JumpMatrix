@@ -1,34 +1,19 @@
 {
   "manifest_version": 3,
   "name": "JumpMatrix",
-  "version": "2.3",
-  "description": "JumpMatrix — визуальные закладки с живыми миниатюрами, категориями, поиском и бэкапом",
-  "chrome_url_overrides": {
-    "newtab": "newtab.html"
-  },
-  "action": {
-    "default_icon": {
-         "300": "icons/300.png"
-      },
-	"default_popup": "popup.html",
-    "default_title": "JumpMatrix"
-  },
+  "version": "1.0.0",
+  "description": "Расширение JumpMatrix для Google Chrome",
+  "permissions": [
+    "alarms",
+    "storage"
+  ],
+  "host_permissions": [
+    "https://github.com*"
+  ],
   "background": {
     "service_worker": "background.js"
   },
-  "permissions": [
-    "storage",
-    "unlimitedStorage",
-    "tabs",
-    "favicon"
-  ],
-  "host_permissions": [
-    "<all_urls>"
-  ],
-  "web_accessible_resources": [
-    {
-      "resources": ["locales/*.json"],
-      "matches": ["<all_urls>"]
-    }
-  ]
+  "action": {
+    "default_popup": "popup.html"
+  }
 }
