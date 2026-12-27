@@ -17,6 +17,7 @@ JumpMatrix/
 ├── README.md                # Beschreibung + Installations- und Update-Anleitung
 └── .gitignore               # .pem-Schlüssel ausschließen (WICHTIG!)
 
+ASCII
 
 JumpMatrix/
 ├── .github/
