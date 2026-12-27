@@ -1,4 +1,4 @@
-const GITHUB_REPO = 'ВАШ_НИК/JumpMatrix'; // Замените на свой репозиторий
+const GITHUB_REPO = 'PerlenForm/JumpMatrix'; // Замените на свой репозиторий
 
 // Проверка при установке/запуске и создание таймера на 24 часа
 chrome.runtime.onInstalled.addListener(() => {
