@@ -1,34 +1,16 @@
-JumpMatrix 
-Begin: 12.2026
+# JumpMatrix
 
-ASCII
+Расширение для Google Chrome.
 
-JumpMatrix/
-├── .github/
-│   └── workflows/
-│       └── release.yml      # Automatische Archiverstellung beim Erstellen eines Versions-Tags
-├── src/                     # Quellcode der Erweiterung
-│   ├── manifest.json        # Manifest der Erweiterung (Manifest V3)
-│   ├── background.js        # Hintergrundskript (hier kann die Update-Prüfung integriert werden)
-│   ├── popup.html
-│   └── icons/
-├── updates/
-│   └── updates.xml          # Datei für den Chrome-Update-Mechanismus (falls verwendet)
-├── README.md                # Beschreibung + Installations- und Update-Anleitung
-└── .gitignore               # .pem-Schlüssel ausschließen (WICHTIG!)
+## Установка
+1. Перейдите в раздел [Releases](../../releases/latest) и скачайте файл `JumpMatrix-vX.X.X.zip`.
+2. Распакуйте архив в постоянную папку на компьютере (например, `C:\Extensions\JumpMatrix`).
+3. Откройте в Chrome страницу `chrome://extensions/`.
+4. В правом верхнем углу включите **Режим разработчика**.
+5. Нажмите **Загрузить распакованное расширение** и выберите папку, куда распаковали архив.
 
-ASCII
-
-JumpMatrix/
-├── .github/
-│   └── workflows/
-│       └── release.yml      # Автосборка архива при создании тега версии
-├── src/                     # Исходный код расширения
-│   ├── manifest.json        # Манифест расширения (Manifest V3)
-│   ├── background.js        # Фоновый скрипт (сюда можно вшить проверку обновлений)
-│   ├── popup.html
-│   └── icons/
-├── updates/
-│   └── updates.xml          # Файл для механизма обновлений Chrome (если используется)
-├── README.md                # Описание + инструкция по установке и обновлению
-└── .gitignore               # Исключаем .pem ключи (ВАЖНО!)
+## Как обновить
+Когда на иконке расширения появится красный значок **UPD**:
+1. Нажмите на иконку JumpMatrix и кликните **Скачать обновление (.zip)**.
+2. Распакуйте содержимое нового архива в ту же папку с заменой старых файлов.
+3. Откройте `chrome://extensions/` и нажмите значок обновления (круговую стрелку) на карточке JumpMatrix.
