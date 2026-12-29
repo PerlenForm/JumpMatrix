@@ -75,7 +75,7 @@ body {
 
 .top-actions { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
 .search-box input {
-  width: 240px;
+  width: 300px;
   padding: 0.55rem 0.9rem;
   border-radius: 20px;
   border: 1px solid var(--border-color);
@@ -331,4 +331,53 @@ body.dark-theme .settings-layout { background: rgba(28, 31, 38, 0.88); }
 .update-box.has-update {
   border-color: var(--accent);
   background: rgba(0, 102, 204, 0.08);
+}
+
+.has-update-badge {
+  position: relative;
+}
+
+.has-update-badge::after {
+  content: '';
+  position: absolute;
+  top: -3px;
+  right: -3px;
+  width: 10px;
+  height: 10px;
+  background-color: #22c55e;
+  border: 2px solid var(--bg-card);
+  border-radius: 50%;
+  box-shadow: 0 0 6px rgba(34, 197, 94, 0.8);
+}
+
+.settings-nav-btn.has-update-badge::after {
+  top: 50%;
+  right: 12px;
+  transform: translateY(-50%);
+}
+
+.preset-bg-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(110px, 1fr));
+  gap: 10px;
+  margin-top: 4px;
+}
+
+.preset-bg-item {
+  height: 68px;
+  border-radius: 8px;
+  border: 2px solid var(--border-color);
+  background-size: cover;
+  background-position: center;
+  cursor: pointer;
+  transition: transform 0.15s, border-color 0.15s;
+}
+
+.preset-bg-item:hover {
+  transform: scale(1.04);
+}
+
+.preset-bg-item.active {
+  border-color: var(--accent);
+  box-shadow: 0 0 0 2px var(--accent);
 }

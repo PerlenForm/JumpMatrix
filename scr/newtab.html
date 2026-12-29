@@ -133,7 +133,14 @@
                 <input type="file" id="bg-file-input" accept="image/*" class="hidden">
                 <button type="button" id="clear-bg-btn" class="btn danger" data-i18n="clearBgBtn">✕ Сбросить фон</button>
               </div>
+			  
               <input type="url" id="bg-url-input" data-i18n-placeholder="bgUrlPlaceholder" placeholder="Или вставьте прямую ссылку на картинку (https://...)">
+			  
+			  <div class="setting-row">
+				<label data-i18n="presetBgLabel">Встроенные фоны (из папки image):</label>
+				<div id="preset-bg-list" class="preset-bg-grid"></div>
+			  </div>
+
             </div>
           </div>
 
@@ -186,10 +193,10 @@
     </form>
   </dialog>
 
-  <script src="i18n.js"></script>
-  <script src="updater.js"></script>
-  <script src="settings.js"></script>
-  <script src="app.js"></script>
+  <script src="js/i18n.js"></script>
+  <script src="js/updater.js"></script>
+  <script src="js/settings.js"></script>
+  <script src="js/app.js"></script>
  </body>
 </html>
 
